@@ -14,7 +14,7 @@ Where:
 * DA_WINDOW    :  The total length of the temporal window, centered at PDY
 
 Important Note:
-In case that observations from several sensors are concatenated, use "cat" for the "INSTRUMENT".
+In case that observations from several sensors are concatenated, use "cat" for the "INSTRUMENT". The same for multiple providers.
 
 See below for examples.
 
@@ -22,4 +22,4 @@ See below for examples.
 **2011100112/ioda.sst.windsat_l3u.ghrsst.24h.nc**
 
 * SST level 2, from several satellites and providers for 10/01/2011 at 12:00z and a 24 hour DA window:  
-**2011100112/ioda.sst.cat_l2.24h.nc**
+**2011100112/ioda.sst.cat_l2.cat.24h.nc**
