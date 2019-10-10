@@ -6,11 +6,11 @@ Use the following convention for naming the IODA observations.
 
 Where:
   
-* YYYYMMDDHH   :  PDY \
-* OBSERVATION  :  Kind of observation \
-* INSTRUMENT   :  Instrument or satellite used for the retrieval \
-* LEVEL        :  The level of the product, for satellite observations  \
-* SOURCE       :  Observation provider \
+* YYYYMMDDHH   :  PDY 
+* OBSERVATION  :  Kind of observation 
+* INSTRUMENT   :  Instrument or satellite used for the retrieval 
+* LEVEL        :  The level of the product, for satellite observations  
+* SOURCE       :  Observation provider
 * DA_WINDOW    :  The total length of the temporal window, centered at PDY
 
 Important Note:
