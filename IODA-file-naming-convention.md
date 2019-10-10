@@ -21,5 +21,5 @@ See below for examples.
 * SST from a specific for L3 windsat from ghrsst for 10/01/2011 at 12:00z and a 24 hour DA window:  
 **2011100112/ioda.sst.windsat_l3u.ghrsst.24h.nc**
 
-* SST level 2, from several satellites and providers:  
+* SST level 2, from several satellites and providers for 10/01/2011 at 12:00z and a 24 hour DA window:  
 **2011100112/ioda.sst.cat_l2.24h.nc**
