@@ -45,9 +45,10 @@ Look for the following problems:
 There is no code without problems if you have identified them, recognize them and create a new Issue (that's your next task).
 * Don't take the feedback personally. The review is of the code, not yourself.
 * Respond all of the reviewer's comments ASAP.
-* Be grateful for the reviewer's time and suggestions and think the effort that somebody to understand your work.
+* Be grateful for the reviewer's time and suggestions and think the effort of somebody to understand your work.
 * Try to understand the reviewer's perspective.
-* Once you receive feedback and address all issues, merge and close the PR/branch. There is no exception to this rule.
+* Once you receive feedback and address all issues, and ask for a new review.
+* When the PR is approved merge and close the PR/branch. 
 
 # PR as Reviewer
 Reviewing is a painful process, and it depends on the personal dedication of the reviewers of how much effort they put. 
