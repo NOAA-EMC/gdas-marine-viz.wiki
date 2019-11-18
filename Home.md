@@ -13,4 +13,6 @@ This wiki page will be populated during development and testing.
 
 [GitHub Basics](https://github.com/NOAA-EMC/godas/wiki/Version-Control-:-Git-and-GitHub)  
 
+[Pull Requests](https://github.com/NOAA-EMC/godas/wiki/Pull-Requests-Rules)
+
 [Visualization of the results](https://github.com/NOAA-EMC/godas/wiki/Visualization-of-results)  
