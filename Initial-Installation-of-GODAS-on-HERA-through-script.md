@@ -37,6 +37,7 @@ Instructions to run these scripts are as follows:
    2-1. Copy two files locally on HERA, e.g. 
 
    ` cp /scratch2/NCEPDEV/marineda/common/test.setup_godas_v1.py ~/ `
+
    ` cp /scratch2/NCEPDEV/marineda/common/test.setup_godas.yaml ~/ `
 
    2-2. Edit five variables in test.setup_godas.yaml. 
