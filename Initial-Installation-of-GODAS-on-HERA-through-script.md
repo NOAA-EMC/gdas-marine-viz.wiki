@@ -32,6 +32,7 @@ Instructions to run these scripts are as follows:
 
     **Caution, the script should be used only for the initial installation of the system.**
 
+
 2. Use of test.setup_godas_v1.py with test.setup_godas.yaml
 
    2-1. Copy two files locally on HERA, e.g. 
