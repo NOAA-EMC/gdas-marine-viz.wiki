@@ -1,6 +1,8 @@
 There are two scripts available to automatically setup and run GODAS on HERA: one shell script and the other one python script.
 1. /scratch2/NCEPDEV/marine/marineda/scripts/godas_init_install_v1p2.sh
+
 2. /scratch2/NCEPDEV/marineda/common/test.setup_godas_v1.py
+
   /scratch2/NCEPDEV/marineda/common/test.setup_godas.yaml
 
 Instructions to run these scripts are as follows:
