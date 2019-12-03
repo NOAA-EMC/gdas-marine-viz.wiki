@@ -58,6 +58,7 @@ Instructions to run these scripts are as follows:
    SKIP_BUILD: False
 
    SKIP_CTEST: False
+
    2-3. Run test.setup_godas_v1.1.py
         `python ~/test.setup_godas_v1.1.py`
 
