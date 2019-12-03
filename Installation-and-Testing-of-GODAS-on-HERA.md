@@ -41,7 +41,7 @@ Instructions to run these scripts are as follows:
 
    2-1. Copy two files locally on HERA, e.g. 
 
-   ` cp /scratch2/NCEPDEV/marineda/common/test.setup_godas_v1.py ~/ `
+   ` cp /scratch2/NCEPDEV/marineda/common/test.setup_godas_v1.1.py ~/ `
 
    ` cp /scratch2/NCEPDEV/marineda/common/test.setup_godas.yaml ~/ `
 
@@ -55,16 +55,15 @@ Instructions to run these scripts are as follows:
 
    WORKFLOW_NAME: workflow_test
 
-   BRANCH_NAME: develop
+   SKIP_BUILD: False
 
-   SKIP_BUILD: True
-
-   2-3. Run test.setup_godas_v1.py
-        `python ~/test.setup_godas_v1.py`
+   SKIP_CTEST: False
+   2-3. Run test.setup_godas_v1.1.py
+        `python ~/test.setup_godas_v1.1.py`
 
    2-4. If new GODAS system build is selected with 'SKIP_BUILD: False' in test.setup_godas.yaml, it will ask for your GitHub credentials.
 
-   2-5. During the run of test.setup_godas_v1.py, rocoto workflow run command will be executed 32 times (max_runs = 16*2 at line number 138 in test.setup_godas_v1.py) with rocoto job submitting intervals of 3 or 6 minutes. If user wants to change the number of rocoto runs, max_runs can be modified accordingly.
+   2-5. During the run of test.setup_godas_v1.1.py, rocoto workflow run command will be executed 32 times (max_runs = 16*2 at line number 138 in test.setup_godas_v1.py) with rocoto job submitting intervals of 3 or 6 minutes. If user wants to change the number of rocoto runs, max_runs can be modified accordingly.
 
    2-6. After loops of rocotorun/rocotostat runs, exit code values of PROJECT_DIR/WORKFLOW_NAME/log/*.log files will be checked for status of GODAS test runs. Upon completion of each job, "exit code 0:0" return value is used for confirmation of successful finish.
 
