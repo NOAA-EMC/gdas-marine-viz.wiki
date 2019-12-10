@@ -5,7 +5,7 @@ This wiki page will be populated during development and testing.
 
 [FAQ](https://github.com/NOAA-EMC/godas/wiki/FAQ)  
 
-[Initial Installation of GODAS on HERA through script](https://github.com/NOAA-EMC/godas/wiki/Initial-Installation-of-GODAS-on-HERA-through-script)
+[Initial Installation of GODAS on HERA through script](https://github.com/NOAA-EMC/godas/wiki/Installation-and-Testing-of-GODAS-on-HERA)
 
 [IODA filenaming convention](https://github.com/NOAA-EMC/godas/wiki/IODA-file-naming-convention)  
 
